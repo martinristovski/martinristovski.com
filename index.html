@@ -43,72 +43,44 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        html { font: 16pt Alata, sans-serif; color: #000; }
-
-        a { color: #0c5202; text-decoration: none; }
-
-        header, main {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            padding: 50px 100px;
+        html {
+            font: 125%/1.6 Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+            color: #1c1c1c;
         }
 
-        h1 { font-size: 48px; margin-bottom: 10px; }
-
-        h2 { font-size: 36px; margin-bottom: 35px; }
-
-        p { max-width: 800px; margin-bottom: 35px; padding: 0 20px; line-height: 2; }
-
-        .btn {
-            width: 300px;
-            margin: 10px 10px 68px;
-            padding: 20px 46px;
-            border-radius: 64px;
-            background: #0c5202;
-            color: #fff;
-            font-weight: 700;
+        body {
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: grid;
+            place-items: center;
+            padding: 48px 28px;
         }
 
-        .contact { display: flex; gap: 18px; }
-        .contact svg { display: block; width: 63px; height: 72px; fill: currentColor; }
-        .visually-hidden {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            overflow: hidden;
-            clip-path: inset(50%);
-            white-space: nowrap;
+        main { width: 100%; max-width: 29rem; }
+
+        h1 {
+            font: 2rem/1.1 Alata, sans-serif;
+            letter-spacing: -0.01em;
+            margin-bottom: 1.1rem;
         }
 
-        @media (max-width: 1000px) { header, main { padding: 50px; } }
-        @media (max-width: 600px) { header, main { padding: 50px 30px; } }
+        p + p { margin-top: 0.9rem; }
+
+        a {
+            color: #0c5202;
+            text-decoration: underline 1px rgba(12, 82, 2, 0.35);
+            text-underline-offset: 0.2em;
+        }
+
+        a:hover { text-decoration-color: currentColor; }
     </style>
 </head>
 
 <body>
-    <header>
-        <h1>Martin Ristovski</h1>
-    </header>
     <main>
-        <h2>About Me</h2>
-        <p>I am a software engineer at <a href="https://kensho.com/">Kensho</a>.</p>
-        <a class="btn" href="Martin_Ristovski_Resume.pdf">Résumé</a>
-
-        <h2>Contact</h2>
-        <!-- Icons: Font Awesome Free (CC BY 4.0), https://fontawesome.com/license/free -->
-        <div class="contact">
-            <a href="mailto:martin.s.ristovski@gmail.com">
-                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32zM209.1 267.9L108.4 207.4c-7.7-4.6-12.4-12.9-12.4-21.9 0-14.1 11.4-25.5 25.5-25.5l204.9 0c14.1 0 25.5 11.4 25.5 25.5 0 9-4.7 17.3-12.4 21.9L238.9 267.9c-4.5 2.7-9.6 4.1-14.9 4.1s-10.4-1.4-14.9-4.1zM352 237.3l0 82.7c0 17.7-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32l0-82.7 96.7 58C202.1 301 213 304 224 304s21.9-3 31.3-8.7l96.7-58z"/></svg><span class="visually-hidden">Email</span>
-            </a>
-            <a href="https://www.linkedin.com/in/martin-ristovski/">
-                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32zm5 170.2l66.5 0 0 213.8-66.5 0 0-213.8zm71.7-67.7a38.5 38.5 0 1 1 -77 0 38.5 38.5 0 1 1 77 0zM317.9 416l0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2-66.4 0z"/></svg><span class="visually-hidden">LinkedIn</span>
-            </a>
-            <a href="https://github.com/martinristovski">
-                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M384 32c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32l320 0zM223.7 96c-88.4 0-159.7 72.2-159.7 160.6 0 69.4 44.1 126.9 103.4 148.4 8.4 3.1 16.6-2.5 16.6-10.9l0-25c-4.4 1.9-10 3.1-15 3.1-20.6 0-32.8-11.2-41.6-32.2-3.4-8.4-7.2-13.4-14.4-14.4-3.7-.3-5-1.9-5-3.8 0-3.7 6.2-6.6 12.5-6.6 9.1 0 16.9 5.6 25 17.2 6.2 9.1 12.8 13.1 20.6 13.1s12.8-2.8 20-10c5.3-5.3 9.4-10 13.1-13.1-41.3-5-70.3-34.7-70.3-73.1 0-15.6 5.6-32.5 15-43.8-4.1-10.3-3.4-32.2 1.2-41.2 12.5-1.6 29.4 5 39.4 14.1 11.9-3.7 24.4-5.6 39.7-5.6s27.8 1.9 39.1 5.3c9.7-8.8 26.9-15.3 39.4-13.8 4.4 8.4 5 30.3 .9 40.9 10 11.9 15.3 27.8 15.3 44.1 0 38.4-29.1 67.5-70.9 72.8 10.6 6.9 17.8 21.9 17.8 39.1l0 32.5c0 9.4 7.8 14.7 17.2 10.9 56.6-21.6 100.9-78.1 100.9-148.1 0-88.4-71.9-160.6-160.3-160.6z"/></svg><span class="visually-hidden">GitHub</span>
-            </a>
-        </div>
+        <h1>Martin Ristovski</h1>
+        <p>I’m a software engineer at <a href="https://kensho.com/">Kensho</a>, where I work on core infrastructure.</p>
+        <p>Here’s my <a href="Martin_Ristovski_Resume.pdf">résumé</a>. The best way to reach me is <a href="mailto:martin.s.ristovski@gmail.com">email</a>, and I’m also on <a href="https://github.com/martinristovski">GitHub</a> and <a href="https://www.linkedin.com/in/martin-ristovski/">LinkedIn</a>.</p>
     </main>
 </body>
 </html>
