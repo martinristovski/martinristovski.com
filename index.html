@@ -73,6 +73,13 @@
         }
 
         a:hover { text-decoration-color: currentColor; }
+
+        :root { color-scheme: light dark; }
+
+        @media (prefers-color-scheme: dark) {
+            html { color: #e6e3dc; background: #161614; }
+            a { color: #77c76b; text-decoration-color: rgba(119, 199, 107, 0.35); }
+        }
     </style>
 </head>
 
